@@ -1,5 +1,5 @@
 # Proyecto-intermodular-Itinerario-Personal-para-la-Empleabilidad
-# 👋 Hola, soy Nicky Cetro Fernández
+#  Hola, soy Nicky Cetro Fernández
 
 Estudiante de **Sistemas Microinformáticos y Redes (SMR 1)**. Aquí recojo los cinco proyectos intermodulares que he desarrollado durante el curso, uno por cada módulo.
 
@@ -22,15 +22,15 @@ Una gestoría necesita equipos estandarizados, seguros y listos para usar desde 
 **¿Para quién está pensado?**
 Gestorías, asesorías fiscales y pymes con equipos de administración que necesitan una configuración técnica profesional.
 
-**🛠️ Tecnologías utilizadas**
+** Tecnologías utilizadas**
 `Windows 11 Pro` `BitLocker` `KeePass 2` `Microsoft 365` `Sage / Wolters Kluwer` `DHCP` `NTFS`
 
-**📸 Captura**
+** Captura**
 
 <!-- Sustituye esta línea por: ![Captura SO](capturas/captura-so.png) -->
-> 🖼️ *Captura pendiente de insertar*
+>  *Captura pendiente de insertar*
 
-**💡 Lo que he aprendido**
+** Lo que he aprendido**
 He aprendido a realizar una instalación limpia de Windows 11, a configurar la red local con DHCP y a aplicar medidas de seguridad reales como BitLocker y el principio de mínimo privilegio. También he entendido la importancia de estandarizar equipos en una empresa para facilitar el soporte técnico.
 
 🔗 [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Sistemas-Operativos-Monopuesto)
@@ -50,18 +50,18 @@ Una empresa con distintos departamentos necesita aislar el tráfico de red por r
 **¿Para quién está pensado?**
 Empresas medianas con varios departamentos que necesitan una infraestructura de red segura y escalable.
 
-**🛠️ Tecnologías utilizadas**
+** Tecnologías utilizadas**
 `Cisco Packet Tracer` `Router Cisco 2911` `Switch Multicapa 3560` `Switch 2960` `VLANs` `NAT/PAT` `DHCP` `DNS` `Inter-VLAN Routing`
 
-**📸 Captura**
+** Captura**
 
 <!-- Sustituye esta línea por: ![Captura Redes](capturas/captura-redes.png) -->
 > 🖼️ *Captura pendiente de insertar*
 
-**💡 Lo que he aprendido**
+** Lo que he aprendido**
 He aprendido a segmentar una red con VLANs para mejorar la seguridad y el rendimiento, a configurar enrutamiento entre VLANs y a usar NAT/PAT para que los equipos internos salgan a internet con una sola IP pública. Packet Tracer me ha permitido probar toda la configuración sin necesidad de hardware real.
 
-🔗 [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Redes)
+ [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Redes)
 
 ---
 
@@ -78,7 +78,7 @@ Una pyme necesita gestionar empleados, nóminas, ausencias y permisos desde cual
 **¿Para quién está pensado?**
 Pymes que quieren digitalizar su gestión de RRHH y responsables IT que evalúan migrar servicios a la nube.
 
-**🛠️ Tecnologías utilizadas**
+** Tecnologías utilizadas**
 `Amazon EC2` `Amazon RDS MySQL` `Amazon S3` `Amazon VPC` `Security Groups` `Elastic IP` `AWS Free Tier`
 
 | Servicio | Uso | Coste (Free Tier) |
@@ -91,12 +91,12 @@ Pymes que quieren digitalizar su gestión de RRHH y responsables IT que evalúan
 **📸 Captura**
 
 <!-- Sustituye esta línea por: ![Captura Nube](capturas/captura-nube.png) -->
-> 🖼️ *Captura pendiente de insertar*
+>  *Captura pendiente de insertar*
 
-**💡 Lo que he aprendido**
+** Lo que he aprendido**
 He aprendido los fundamentos de la computación en la nube y cómo seleccionar servicios AWS según las necesidades reales de una empresa. También he practicado el cálculo de costes y he entendido conceptos como VPC, Security Groups y la importancia de elegir una región europea para cumplir el RGPD.
 
-🔗 [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Fundamentos-de-Computaci-n-en-la-Nube)
+ [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Fundamentos-de-Computaci-n-en-la-Nube)
 
 ---
 
@@ -116,12 +116,12 @@ Departamentos IT de cualquier empresa, talleres de reparación y centros educati
 **🛠️ Conocimientos aplicados**
 `Ensamblaje de PC` `Identificación de componentes` `BIOS / UEFI` `Instalación de SO` `Mantenimiento preventivo` `Diagnóstico y resolución de incidencias`
 
-**📸 Captura**
+** Captura**
 
 <!-- Sustituye esta línea por: ![Captura Montaje](capturas/captura-montaje.png) -->
-> 🖼️ *Captura pendiente de insertar*
+>  *Captura pendiente de insertar*
 
-**💡 Lo que he aprendido**
+** Lo que he aprendido**
 He aprendido a montar un equipo desde cero identificando cada componente y sus compatibilidades. También he practicado el mantenimiento preventivo y el diagnóstico de fallos de hardware, lo que me ha dado soltura para afrontar problemas técnicos reales en entornos de trabajo.
 
 🔗 [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Montaje-y-mantenimiento)
@@ -141,23 +141,23 @@ En cualquier empresa, la correcta gestión documental y la comunicación escrita
 **¿Para quién está pensado?**
 Cualquier empresa con necesidades administrativas: departamentos de RRHH, contabilidad, ventas o gestión interna.
 
-**🛠️ Tecnologías utilizadas**
+** Tecnologías utilizadas**
 `Microsoft Word` `Microsoft Excel` `Microsoft PowerPoint` `Microsoft 365`
 
-**📸 Captura**
+** Captura**
 
 <!-- Sustituye esta línea por: ![Captura Ofimática](capturas/captura-ofimatica.png) -->
-> 🖼️ *Captura pendiente de insertar*
+>  *Captura pendiente de insertar*
 
-**💡 Lo que he aprendido**
+** Lo que he aprendido**
 He aprendido a usar las herramientas ofimáticas a nivel profesional: crear documentos bien formateados, hojas de cálculo con fórmulas y tablas dinámicas, y presentaciones claras y visuales. También he mejorado mi capacidad para comunicar información de forma ordenada y adaptada al destinatario.
 
-🔗 [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Ofim-tica)
+ [Ver repositorio](https://github.com/paulcetro-cf/Proyecto-intermodular-Ofim-tica)
 
 ---
 
-## 🙋 Sobre mí
+##  Sobre mí
 
 Estudiante de SMR 1 con interés en redes, sistemas y administración de infraestructura IT. Este repositorio recoge mi trabajo durante el primer curso.
 
-📌 GitHub: [github.com/paulcetro-cf](https://github.com/paulcetro-cf)
+ GitHub: [github.com/paulcetro-cf](https://github.com/paulcetro-cf)
